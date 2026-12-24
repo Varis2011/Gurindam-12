@@ -76,4 +76,4 @@ Setiap adegan memakai tepat satu dari `next`, `choices`, atau `ending`.
 
 ## Menerbitkan
 
-Unggah isi folder `public/` ke akar domain. Semua alamat `/cerita/...` harus dijawab dengan `index.html`. Aturan untuk Vercel ada di `vercel.json`, dan untuk Netlify serta Cloudflare Pages di `public/_redirects`. Di layanan lain, aktifkan pengaturan "single-page app" atau "fallback".
+Unggah isi folder `public/` ke akar domain. Semua alamat `/cerita/...` harus dijawab dengan `index.html`. Aturan untuk Netlify dan Cloudflare Pages sudah ada di `public/_redirects`. Di layanan lain, aktifkan pengaturan "single-page app" atau "fallback".
